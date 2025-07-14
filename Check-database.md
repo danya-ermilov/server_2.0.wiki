@@ -1,6 +1,6 @@
 Turn on the db
 ```bash
-sudo systemctl status postgresql
+sudo systemctl start postgresql
 ```
 Connect to db
 ```bash

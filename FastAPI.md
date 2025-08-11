@@ -1,0 +1,1 @@
+How to start - https://fastapi.tiangolo.com/ru/fastapi-cli/
